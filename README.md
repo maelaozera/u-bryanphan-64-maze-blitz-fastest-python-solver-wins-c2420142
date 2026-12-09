@@ -1,21 +1,21 @@
-# 64-Maze Blitz: Fastest Python Solver
+# 64-Maze Blitz: Fastest Python Solver Wins
 
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
-[![rank](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/maelaozera/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/rank.svg)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
-[![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/reward.svg)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
+[![make.fun · u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142.svg)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
+[![rank](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/maelaozera/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/rank.svg)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
+[![reward](https://make.fun/badge/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/maelaozera/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142/reward.svg)](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
 
-A fast, exact shortest-path solver for batches of grid mazes, written in
-pure Python 3.13 (standard library only, single file `main.py`).
+Solver BFS dua arah tercepat untuk batch maze grid — Python 3.13 stdlib, membaca `/input/<id>.in` dan menulis `/output/<id>.out`.
 
-The program reads a batch of mazes from `/input/<id>.in` and writes one
-answer per maze to `/output/<id>.out`: the minimum number of 4-directional
-steps from `S` to `E`, or `-1` if `E` cannot be reached.
+Bounty: [64-Maze Blitz: Fastest Python Solver Wins](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142)
 
-Method: bidirectional breadth-first search, level by level, over a flat
-one-dimensional grid padded with walls, so no bounds checks are needed.
-Walls are pre-marked in the visited array, so the inner loop tests a
-single byte per neighbour. The two searches expand one level at a time,
-alternating sides; the first level in which they meet yields the
-shortest distance.
+## Cara kerja
 
-Entry for the [make.fun bounty](https://make.fun/bounty/u-bryanphan-64-maze-blitz-fastest-python-solver-wins-c2420142).
+Untuk setiap maze grid di `/input/<id>.in`, solver menjalankan bidirectional BFS (pencarian dua arah dari start dan goal) untuk menemukan jalur terpendek dengan cepat, lalu menulis hasilnya ke `/output/<id>.out`.
+
+## Menjalankan
+
+```bash
+python3 main.py
+```
+
+Tidak ada dependensi di luar Python 3.13 standard library.
